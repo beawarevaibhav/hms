@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<h2>hospital managment system</h2>
+
+<nav id="nav">
+    <ul id="menu">
+        <li>home</li>
+        <li>about</li>
+        <li>doctors</li>
+    </ul>
+
+    <div class="icon">
+        <img src="icon.png" alt="">
+    </div>
+</nav>
+
+<br><br><br>
+
+<button id="add-patient">add patient</button>
+
+<div class="patient-form">
+    <form>
+        <p>patient name</p>
+        <input type="text">
+
+        <p>age</p>
+        <input type="number">
+
+        <p>gender</p>
+        <input type="text">
+
+        <p>problem</p>
+        <input type="text">
+
+        <button id="submit" type="submit">submit</button>
+    </form>
+</div>
+
+<!-- cards will appear here -->
+<div id="cards"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
